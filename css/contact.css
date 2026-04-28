@@ -1,0 +1,139 @@
+.container-fluid{
+    background-color: #0d6efd;
+    display: flex;
+    justify-content: center;
+
+}
+.section-center{
+    width: 1110px;
+    
+    padding: 100px 0 30px 0;
+    
+    
+}
+.column1-contact{
+    background-color: white;
+    padding: 40px 45px;
+    position: relative;
+    top: -25%;
+    z-index: 1;
+    
+    
+   
+    
+    
+}
+.name-phone{
+    display: flex;
+    gap: 30px;
+}
+.name input{
+    width: 257px;
+    height: 48px;
+}
+.email{
+    margin: 25px 0;
+}
+.email input{
+    width: 100%;
+    height: 48px;
+}
+.write textarea{
+    width: 100%;
+    height: 200px;
+}
+.button{
+    margin: 10px 0;
+}
+.button button{
+    background-color: #0d6efd;
+    color: white ;
+    border-style: none;
+    width: 150px;
+    height: 45px;
+    border-radius: 25px;
+}
+.column2-contact{
+    
+    display: flex;
+    justify-content: end;
+   
+}
+.column2-end{
+    width: 82%;
+   
+}
+
+.column2-end p{
+    color: rgba(199, 199, 199, 0.516);
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+.column2-end h1{
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 28px;
+    line-height: 55px;
+
+}
+
+@media only screen and (max-width: 1200px){
+   .section-center{
+    width: 900px;
+   }
+   .name input{
+    width: 195px;
+   }
+  
+}
+
+@media only screen and (max-width: 992px){
+    .section-center{
+        width: 700px;
+    }
+    .name-phone{
+        display: block;
+        
+    }
+    .name input{
+        width: 100%;
+        
+    }
+    .column2-contact p{
+        font-size: 13px;
+        margin-top: 20px;
+    }
+    .column2-contact h1{
+        font-size: 25px;
+        line-height: 35px;
+    }
+}
+
+@media only screen and (max-width: 767px){
+
+
+    .section-center{
+        width: 550px;
+    }
+
+    
+    .column2-contact{
+    display: block;
+    
+    
+}
+.column2-end{
+    width: 100%;
+    padding: 0 20px;
+    margin-top: -120px;
+    
+   
+}
+
+}
+
+@media only screen and (max-width: 576px){
+    .section-center{
+        width: 100%;
+    }
+}
