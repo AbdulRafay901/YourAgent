@@ -35,7 +35,6 @@ YourAgent/
 │   ├── blog.css
 │   ├── contact.css
 │   ├── PropertyPage.css
-│   ├── README.md
 │   └── style.css
 │
 ├── images/
@@ -45,6 +44,7 @@ YourAgent/
 ├── blog.html
 ├── contact.html
 ├── PropertyPage.html
+├── README.md
 └── script.js
 ```
 
