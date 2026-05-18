@@ -8,7 +8,6 @@ https://youragents.netlify.app/
 
 📸 Preview
 
-Add a screenshot of your landing page here
 ![YourAgent Preview](./images/preview.png)
 
 
